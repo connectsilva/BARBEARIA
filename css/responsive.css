@@ -1,0 +1,17 @@
+/* Celular: barra inferior + painel "Mais" */
+#menu{position:fixed;left:0;right:0;bottom:0;z-index:3;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--linha);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+#menu a,#menu button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;background:none;border:0;border-radius:10px;color:var(--suave);font-size:.75rem}
+#menu [aria-current=page]{color:var(--ouro)}
+#menu .extra{display:none}
+#menu.aberto{grid-template-columns:repeat(3,1fr);max-height:80vh;overflow:auto;border-radius:18px 18px 0 0}
+#menu.aberto .extra{display:flex}
+#fundo{position:fixed;inset:0;background:#0009;z-index:2}
+@media(min-width:700px){.grade,.atalhos{grid-template-columns:repeat(4,1fr)}}
+/* Computador: menu lateral */
+@media(min-width:900px){
+  body{padding-left:230px}
+  #menu,#menu.aberto{display:flex;flex-direction:column;top:0;right:auto;width:230px;max-height:none;overflow:auto;border-radius:0;border-right:1px solid var(--linha);padding:16px 10px}
+  #menu a,#menu .extra{display:flex;flex-direction:row;justify-content:flex-start;gap:12px;min-height:44px;padding:0 12px;font-size:1rem;flex:none}
+  #menu button,#fundo{display:none}
+  main{margin:0 auto;padding:28px 32px}
+}
