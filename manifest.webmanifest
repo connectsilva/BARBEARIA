@@ -1,0 +1,2 @@
+{"name":"Barber Pro","short_name":"Barber Pro","lang":"pt-BR","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#121214","theme_color":"#121214",
+"icons":[{"src":"assets/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"assets/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
